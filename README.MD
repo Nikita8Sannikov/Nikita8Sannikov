@@ -19,7 +19,7 @@
 
 <!-- <div align="center">I build web applications and integrations with external APIs (REST, GraphQL, OAuth, webhooks).</div> -->
 
-- 🚀 **I’m currently working** on my [Bento Portfolio](https://github.com/Nikita8Sannikov/Bento-Portfolio-Next.js)
+- 🚀 **I’m currently working** on [Media-Forge](https://github.com/Nikita8Sannikov/Media-Forge)
 - 🌱 **I’m currently learning** Nest.js
 - 🌍 **I'm based** in Serbia
 - 🧩 **Fun Fact:** Coding is like a puzzle for me – I just happen to prefer digital pieces! 🔢🧠
