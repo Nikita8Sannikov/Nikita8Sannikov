@@ -134,7 +134,7 @@ Fullstack e-commerce application with authentication, cart management and admin 
 
 Headless React confirmation utility for asynchronous actions. Provides a confirmation lifecycle hook and a ready-to-use confirmation component.
 
-[GitHub](https://github.com/Nikita8Sannikov/npm_react_confirm) · [npm](https://www.npmjs.com/package/react-confirm-action)
+[Repository](https://github.com/Nikita8Sannikov/npm_react_confirm) · [npm](https://www.npmjs.com/package/react-confirm-action) · [Demo](https://nikita8sannikov.github.io/npm_react_confirm/)
 
 <hr/>
 
